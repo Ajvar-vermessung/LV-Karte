@@ -1,238 +1,238 @@
 {
   "version": 2,
-  "tag": "karte-20261130-z15-l",
-  "quelle": "20261130.pmtiles",
-  "datum": "20261130",
-  "gebaut": "2026-11-30T13:42:03Z",
+  "tag": "karte-20261207-z15-l",
+  "quelle": "20261207.pmtiles",
+  "datum": "20261207",
+  "gebaut": "2026-12-07T13:27:42Z",
   "maxzoom": 15,
   "gebiete": [
     {
       "id": "de",
-      "groesse": 5479377210,
-      "sha256": "8f363b2126aeb080f9c7c80b8b81d60d83b9ed5c96f86808ad580207e8510475",
+      "groesse": 5482723647,
+      "sha256": "35ee4b2e379a13465d3f604829ad48a765bba99087ab42fc4b283bdc65175c94",
       "teile": [
         {
           "name": "de.pmtiles.teil00",
           "groesse": 1992294400,
-          "sha256": "07935f10df6f87804f4cdf8c2c0fbb087c7384383b2995562fd992b3f4035a43"
+          "sha256": "ad79f302d362d99fe6bb1ce891a521bcc103ed9a050be4c8e505620a68f66e0f"
         },
         {
           "name": "de.pmtiles.teil01",
           "groesse": 1992294400,
-          "sha256": "465fea8dbc30924793b8947775d93b2bc2a6fb39e6d888878a3bcc97d83f5293"
+          "sha256": "cb93a3147802cbae3c0bc38172c25e8f43e5a4cc23606fec238c64466940c75e"
         },
         {
           "name": "de.pmtiles.teil02",
-          "groesse": 1494788410,
-          "sha256": "758c76983fb9fb5ee8807315b3373fdf5f28d10b99dcedf62cc3cdf38678de39"
+          "groesse": 1498134847,
+          "sha256": "4e4c4105e910b5789c25fd7d7dbf77a5b9911c60414888971bd671abaf14fd6d"
         }
       ],
       "name": "Ganz Deutschland"
     },
     {
       "id": "bw",
-      "groesse": 762068008,
-      "sha256": "1eae17eb379283a6e2de2e6977f9a60db4218aa684080ca4ef17663fb492c5f2",
+      "groesse": 762496340,
+      "sha256": "24f43962976f818116b63526100c600769a5dfaa0a28381b2d1eaa9d3ed5c7b8",
       "teile": [
         {
           "name": "bw.pmtiles.teil00",
-          "groesse": 762068008,
-          "sha256": "1eae17eb379283a6e2de2e6977f9a60db4218aa684080ca4ef17663fb492c5f2"
+          "groesse": 762496340,
+          "sha256": "24f43962976f818116b63526100c600769a5dfaa0a28381b2d1eaa9d3ed5c7b8"
         }
       ],
       "name": "Baden-Württemberg"
     },
     {
       "id": "by",
-      "groesse": 1080666812,
-      "sha256": "92c1e2a8f551da247267c735bd1cb03ca87a6acb25d2ee34fb7cf0ac67843737",
+      "groesse": 1081067478,
+      "sha256": "342019af6eb40fca55a49205b735c866fa8a22e31b0ac9f9e2b220406d34fe1c",
       "teile": [
         {
           "name": "by.pmtiles.teil00",
-          "groesse": 1080666812,
-          "sha256": "92c1e2a8f551da247267c735bd1cb03ca87a6acb25d2ee34fb7cf0ac67843737"
+          "groesse": 1081067478,
+          "sha256": "342019af6eb40fca55a49205b735c866fa8a22e31b0ac9f9e2b220406d34fe1c"
         }
       ],
       "name": "Bayern"
     },
     {
       "id": "be",
-      "groesse": 83069483,
-      "sha256": "89bafa3578b19c7cd2b252a321bd72573097286421118b48c823fe255472b246",
+      "groesse": 83107016,
+      "sha256": "57faf83da62c7307b398dcd417530609fce6789fb7d2a35a7bc4c73534696316",
       "teile": [
         {
           "name": "be.pmtiles.teil00",
-          "groesse": 83069483,
-          "sha256": "89bafa3578b19c7cd2b252a321bd72573097286421118b48c823fe255472b246"
+          "groesse": 83107016,
+          "sha256": "57faf83da62c7307b398dcd417530609fce6789fb7d2a35a7bc4c73534696316"
         }
       ],
       "name": "Berlin"
     },
     {
       "id": "bb",
-      "groesse": 337474402,
-      "sha256": "faf75d0e9b62488a0e7ba63117aa6ea2852df916384ac4e6113d2afa2919e25a",
+      "groesse": 337904365,
+      "sha256": "fccab2fd4943ed2880ffb924dd22d322c47e6f7abd9b4392abb1c2b6f5a9c28b",
       "teile": [
         {
           "name": "bb.pmtiles.teil00",
-          "groesse": 337474402,
-          "sha256": "faf75d0e9b62488a0e7ba63117aa6ea2852df916384ac4e6113d2afa2919e25a"
+          "groesse": 337904365,
+          "sha256": "fccab2fd4943ed2880ffb924dd22d322c47e6f7abd9b4392abb1c2b6f5a9c28b"
         }
       ],
       "name": "Brandenburg"
     },
     {
       "id": "hb",
-      "groesse": 28357826,
-      "sha256": "f6351f5df0d102f2fcd755244084bb2ecc9ba4036494d9bdba1a66c71e926ae8",
+      "groesse": 28362507,
+      "sha256": "02a027b63bddaf1ee275e018da5c8687a8801f9602d88abd1931dc8b36e7a604",
       "teile": [
         {
           "name": "hb.pmtiles.teil00",
-          "groesse": 28357826,
-          "sha256": "f6351f5df0d102f2fcd755244084bb2ecc9ba4036494d9bdba1a66c71e926ae8"
+          "groesse": 28362507,
+          "sha256": "02a027b63bddaf1ee275e018da5c8687a8801f9602d88abd1931dc8b36e7a604"
         }
       ],
       "name": "Bremen"
     },
     {
       "id": "hh",
-      "groesse": 58340034,
-      "sha256": "2bb58f9ef9d28b320a8e12c10df5ec2e4ed8767f9d4e418ed4d8e8f2a87627e2",
+      "groesse": 58358241,
+      "sha256": "205b355f7b21ae3cdf76fd3e84ad19323232caa2db14d73325dd25b277ae1352",
       "teile": [
         {
           "name": "hh.pmtiles.teil00",
-          "groesse": 58340034,
-          "sha256": "2bb58f9ef9d28b320a8e12c10df5ec2e4ed8767f9d4e418ed4d8e8f2a87627e2"
+          "groesse": 58358241,
+          "sha256": "205b355f7b21ae3cdf76fd3e84ad19323232caa2db14d73325dd25b277ae1352"
         }
       ],
       "name": "Hamburg"
     },
     {
       "id": "he",
-      "groesse": 446800654,
-      "sha256": "8ab6d8ebb5be53aa179618cf3cdca648be48402f3934f4491f05a48235fd652f",
+      "groesse": 447177807,
+      "sha256": "a016b6cdd858a71c6b22527f365edb98d22f0f38265c1b63c8ad33f553c9071f",
       "teile": [
         {
           "name": "he.pmtiles.teil00",
-          "groesse": 446800654,
-          "sha256": "8ab6d8ebb5be53aa179618cf3cdca648be48402f3934f4491f05a48235fd652f"
+          "groesse": 447177807,
+          "sha256": "a016b6cdd858a71c6b22527f365edb98d22f0f38265c1b63c8ad33f553c9071f"
         }
       ],
       "name": "Hessen"
     },
     {
       "id": "mv",
-      "groesse": 225912344,
-      "sha256": "33168d5c4f1a95738db7e0411c80e25dbc83c3b95ba2d141a3708bbd6f0e1773",
+      "groesse": 226033262,
+      "sha256": "3f3858e8e05c11188fe2171b7d15e4acf0e9faac7f04128552062d6062bfddfa",
       "teile": [
         {
           "name": "mv.pmtiles.teil00",
-          "groesse": 225912344,
-          "sha256": "33168d5c4f1a95738db7e0411c80e25dbc83c3b95ba2d141a3708bbd6f0e1773"
+          "groesse": 226033262,
+          "sha256": "3f3858e8e05c11188fe2171b7d15e4acf0e9faac7f04128552062d6062bfddfa"
         }
       ],
       "name": "Mecklenburg-Vorpommern"
     },
     {
       "id": "ni",
-      "groesse": 739976187,
-      "sha256": "09a444afaaafa26e65fb3ca63fc1d9d66261ecd26efc4fdcdfbf10f3fb7fec09",
+      "groesse": 740329418,
+      "sha256": "8197fbe50e78ab27b54a41da4f833d285daec65d9f9dfb442d71911edb3c927c",
       "teile": [
         {
           "name": "ni.pmtiles.teil00",
-          "groesse": 739976187,
-          "sha256": "09a444afaaafa26e65fb3ca63fc1d9d66261ecd26efc4fdcdfbf10f3fb7fec09"
+          "groesse": 740329418,
+          "sha256": "8197fbe50e78ab27b54a41da4f833d285daec65d9f9dfb442d71911edb3c927c"
         }
       ],
       "name": "Niedersachsen"
     },
     {
       "id": "nw",
-      "groesse": 982996453,
-      "sha256": "a9e720cf8bf95d776525e6ffa9216d703e1bc76bb7ac0d38a9bd9c42f708f139",
+      "groesse": 983421976,
+      "sha256": "5b18568e36c633f42ac99c85b3e64ab30abbde1c8f3ed013cc80550ee754bbd1",
       "teile": [
         {
           "name": "nw.pmtiles.teil00",
-          "groesse": 982996453,
-          "sha256": "a9e720cf8bf95d776525e6ffa9216d703e1bc76bb7ac0d38a9bd9c42f708f139"
+          "groesse": 983421976,
+          "sha256": "5b18568e36c633f42ac99c85b3e64ab30abbde1c8f3ed013cc80550ee754bbd1"
         }
       ],
       "name": "Nordrhein-Westfalen"
     },
     {
       "id": "rp",
-      "groesse": 412605808,
-      "sha256": "ffbead59076bcc39b1a279bd587568fc96af95068a81008c9c51dd03069dce54",
+      "groesse": 413281668,
+      "sha256": "7301395d232f527af4c6e77c6d0b39cdfe99c550db01d8c3bb4dbe4b1c8362d7",
       "teile": [
         {
           "name": "rp.pmtiles.teil00",
-          "groesse": 412605808,
-          "sha256": "ffbead59076bcc39b1a279bd587568fc96af95068a81008c9c51dd03069dce54"
+          "groesse": 413281668,
+          "sha256": "7301395d232f527af4c6e77c6d0b39cdfe99c550db01d8c3bb4dbe4b1c8362d7"
         }
       ],
       "name": "Rheinland-Pfalz"
     },
     {
       "id": "sl",
-      "groesse": 78934413,
-      "sha256": "687bab88576fe3c190d9056a312fdd755dded2f214b59f74ddb04c179f08d5ae",
+      "groesse": 79121413,
+      "sha256": "d1a01bc7dd46372c456b0fa4c3842c59ebc216ced2e6855397ee894362484add",
       "teile": [
         {
           "name": "sl.pmtiles.teil00",
-          "groesse": 78934413,
-          "sha256": "687bab88576fe3c190d9056a312fdd755dded2f214b59f74ddb04c179f08d5ae"
+          "groesse": 79121413,
+          "sha256": "d1a01bc7dd46372c456b0fa4c3842c59ebc216ced2e6855397ee894362484add"
         }
       ],
       "name": "Saarland"
     },
     {
       "id": "sn",
-      "groesse": 339573777,
-      "sha256": "670ad312bcd3c9588aecdc9fbee511f704be0afff115ed8ced11ded58d93d818",
+      "groesse": 339686610,
+      "sha256": "34c79a21861665c75e8f83e2da0e717cb2a56d435c8e5022e483e7d1ab72f53c",
       "teile": [
         {
           "name": "sn.pmtiles.teil00",
-          "groesse": 339573777,
-          "sha256": "670ad312bcd3c9588aecdc9fbee511f704be0afff115ed8ced11ded58d93d818"
+          "groesse": 339686610,
+          "sha256": "34c79a21861665c75e8f83e2da0e717cb2a56d435c8e5022e483e7d1ab72f53c"
         }
       ],
       "name": "Sachsen"
     },
     {
       "id": "st",
-      "groesse": 258253024,
-      "sha256": "b2de36cfcd48e12d2c50f3eddf28c77c6f29cc109ff0c1a9603ba10c22d16529",
+      "groesse": 258506193,
+      "sha256": "6c5c82be3883e3f27a27fcc16a5d59d99045a5e524b2f4ad2f3ac29c5192fe30",
       "teile": [
         {
           "name": "st.pmtiles.teil00",
-          "groesse": 258253024,
-          "sha256": "b2de36cfcd48e12d2c50f3eddf28c77c6f29cc109ff0c1a9603ba10c22d16529"
+          "groesse": 258506193,
+          "sha256": "6c5c82be3883e3f27a27fcc16a5d59d99045a5e524b2f4ad2f3ac29c5192fe30"
         }
       ],
       "name": "Sachsen-Anhalt"
     },
     {
       "id": "sh",
-      "groesse": 238683091,
-      "sha256": "8e13f57be469faa5f5123c676a48425cde4168a05bc2ea7923fd49f36d0b92ff",
+      "groesse": 238825360,
+      "sha256": "1d754bcbc39ec065687ed8402f13a87c1da3d951e990b7507d6d7ea4fda8ba12",
       "teile": [
         {
           "name": "sh.pmtiles.teil00",
-          "groesse": 238683091,
-          "sha256": "8e13f57be469faa5f5123c676a48425cde4168a05bc2ea7923fd49f36d0b92ff"
+          "groesse": 238825360,
+          "sha256": "1d754bcbc39ec065687ed8402f13a87c1da3d951e990b7507d6d7ea4fda8ba12"
         }
       ],
       "name": "Schleswig-Holstein"
     },
     {
       "id": "th",
-      "groesse": 259667917,
-      "sha256": "d7a3ac4021418565f2e3f705d3b630a4db12654a10ec0b16dfc985d75e892a17",
+      "groesse": 259722581,
+      "sha256": "d5b199bd85d5a621726099d9d55d2de182dda08cd1bca271508698a4eb817bc7",
       "teile": [
         {
           "name": "th.pmtiles.teil00",
-          "groesse": 259667917,
-          "sha256": "d7a3ac4021418565f2e3f705d3b630a4db12654a10ec0b16dfc985d75e892a17"
+          "groesse": 259722581,
+          "sha256": "d5b199bd85d5a621726099d9d55d2de182dda08cd1bca271508698a4eb817bc7"
         }
       ],
       "name": "Thüringen"
